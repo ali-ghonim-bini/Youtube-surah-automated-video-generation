@@ -25,3 +25,8 @@ token_meta.json
 active_series.json
 Logs.json
 Logs/
+
+# Caption work: run by hand in sessions, never committed
+tools/captions.py
+Captions_Progress.json
+Captions/
